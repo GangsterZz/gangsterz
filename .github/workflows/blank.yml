@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G@ngsterZ</title>
+  <style>
+    :root {
+      --bg: #111;
+      --text: #eee;
+      --accent: #d4af37;
+      --card: #1a1a1a;
+      --hover: #d4af37;
+    }
+    body.light {
+      --bg: #f5f5f5;
+      --text: #111;
+      --accent: #d4af37;
+      --card: #fff;
+      --hover: #111;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.5s, color 0.5s;
+    }
+    header {
+      background: linear-gradient(135deg, #000, var(--accent));
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      color: var(--text);
+      font-size: 2.5rem;
+    }
+    #theme-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: var(--accent);
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    #theme-toggle:hover {
+      background: var(--text);
+      color: var(--bg);
+    }
+    .ad {
+      margin: 1rem 0;
+      text-align: center;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--accent);
+      border-radius: 15px;
+      padding: 1.5rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.8);
+    }
+    .card h2 {
+      color: var(--accent);
+    }
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      position: sticky;
+      top: 2rem;
+      height: fit-content;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #000;
+      color: var(--accent);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    input[type="email"] {
+      padding: 0.7rem;
+      border-radius: 6px;
+      border: none;
+    }
+    button.subscribe {
+      padding: 0.7rem;
+      background: var(--accent);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button.subscribe:hover {
+      background: var(--text);
+      color: var(--bg);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👑 G@ngsterZ 👑</h1>
+    <button id="theme-toggle">Modo Claro</button>
+    <!-- AdSense Header -->
+    <div class="ad">
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-TU_ID_EDITOR"
+        data-ad-slot="HEADER_SLOT"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+  </header>
+
+  <main>
+    <div class="content">
+      <div class="card">
+        <h2>Primer Post</h2>
+        <p>Bienvenido a <strong>G@ngsterZ</strong>. Aquí van tus frases, reflexiones y estilo de vida. 💭</p>
+      </div>
+      <!-- AdSense Entre Posts -->
+      <div class="ad">
+        <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-TU_ID_EDITOR"
+          data-ad-slot="MIDDLE_SLOT"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+      <div class="card">
+        <h2>Post de Ejemplo</h2>
+        <p>Este es un ejemplo de cómo lucirá tu contenido con un diseño oscuro-dorado elegante.</p>
+      </div>
+    </div>
+
+    <aside>
+      <!-- Sidebar AdSense -->
+      <div class="ad">
+        <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-TU_ID_EDITOR"
+          data-ad-slot="SIDEBAR_SLOT"
+          data-ad-format="vertical"
+          data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+      <div class="ad">[Afiliado / Oferta Especial]</div>
+      <div class="card">
+        <h2>Suscríbete</h2>
+        <p>Recibe frases exclusivas de <strong>G@ngsterZ</strong> directo en tu correo:</p>
+        <form action="https://TU_URL_MAILCHIMP" method="post" target="_blank">
+          <input type="email" name="EMAIL" placeholder="Tu correo" required>
+          <button type="submit" class="subscribe">Suscribirme</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <!-- Footer AdSense -->
+    <div class="ad">
+      <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="ca-pub-TU_ID_EDITOR"
+        data-ad-slot="FOOTER_SLOT"
+        data-ad-format="auto"
+        data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+    © 2025 G@ngsterZ — Respeto y Estilo
+  </footer>
+
+  <!-- AdSense Script -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      if(document.body.classList.contains('light')){
+        btn.textContent = 'Modo Oscuro';
+      } else {
+        btn.textContent = 'Modo Claro';
+      }
+    });
+  </script>
+</body>
+</html>
